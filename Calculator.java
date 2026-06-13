@@ -1,9 +1,13 @@
 public class Calculator {
     public static void main(String[] args) {
 
-        double a = Double.parseDouble(args[0]);
-        double b = Double.parseDouble(args[1]);
+        double num1 = 10;
+        double num2 = 20;
 
-        System.out.println("Sum = " + (a + b));
+        double sum = num1 + num2;
+
+        System.out.println("Number 1: " + num1);
+        System.out.println("Number 2: " + num2);
+        System.out.println("Sum = " + sum);
     }
 }
